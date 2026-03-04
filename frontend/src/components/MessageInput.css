@@ -1,0 +1,76 @@
+.message-input-container {
+  background-color: var(--bg-primary);
+  padding: 8px 16px;
+  border-top: 1px solid var(--border-color);
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.message-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--bg-secondary);
+  border-radius: 24px;
+  padding: 8px 12px;
+  transition: background-color 0.3s;
+}
+
+.message-input-form {
+  flex: 1;
+  display: flex;
+}
+
+.message-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: var(--text-primary);
+  background: transparent;
+  padding: 0;
+  font-family: inherit;
+  transition: color 0.3s;
+}
+
+.message-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.emoji-button,
+.attach-button,
+.mic-button,
+.send-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: background-color 0.2s, color 0.3s;
+  flex-shrink: 0;
+}
+
+.emoji-button:hover,
+.attach-button:hover,
+.mic-button:hover,
+.send-button:hover {
+  background-color: var(--hover-bg);
+}
+
+.send-button {
+  color: #25d366;
+}
+
+.send-button svg {
+  display: block;
+}
+
+.mic-button svg,
+.emoji-button svg,
+.attach-button svg {
+  display: block;
+}
+
